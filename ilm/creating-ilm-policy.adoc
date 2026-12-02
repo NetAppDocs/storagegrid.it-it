@@ -257,7 +257,7 @@ In alternativa, è possibile attivare un singolo criterio dalla pagina *ILM* > *
 --
 .Attivare più policy
 --
-Per attivare più policy, è necessario creare tag policy e assegnare una policy a ciascun tag.  Puoi creare un massimo di 10 tag di policy per la tua griglia.
+Per attivare più criteri, devi creare dei tag per i criteri e assegnare un criterio a ciascun tag. Puoi creare un massimo di 40 tag per i criteri per la tua grid.
 
 
 TIP: Quando vengono utilizzati più tag di policy, se i tenant riassegnano frequentemente i tag di policy ai bucket, le prestazioni della griglia potrebbero risentirne.  Se hai tenant non attendibili, valuta la possibilità di utilizzare solo il tag di policy Default.

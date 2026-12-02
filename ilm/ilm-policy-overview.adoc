@@ -63,7 +63,7 @@ Ad esempio, potresti avere tre tag denominati Gold, Silver e Bronze. È possibil
 
 
 
-NOTE: Puoilink:../ilm/creating-ilm-policy.html#activate-ilm-policy["creare un massimo di 10 tag di policy"] per la tua griglia.
+NOTE: Puoi link:../ilm/creating-ilm-policy.html#activate-ilm-policy["crea un massimo di 40 tag di policy"] per la tua griglia.
 
 Tag criterio ILM predefinito:: Quando si installa StorageGRID, viene creato automaticamente un tag di criterio ILM predefinito. Ogni griglia deve avere un criterio attivo assegnato al tag predefinito. Il criterio predefinito si applica a tutti i bucket S3 non contrassegnati.
 
