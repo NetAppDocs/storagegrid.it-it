@@ -449,9 +449,13 @@ La passphrase per decifrare la chiave privata del client.  Se la chiave privata 
 ** Se è possibile raggiungere l'endpoint utilizzando le credenziali specificate, viene visualizzato un messaggio di esito positivo. La connessione all'endpoint viene convalidata da un nodo in ogni sito.
 ** Se la convalida dell'endpoint non riesce, viene visualizzato un messaggio di errore. Se è necessario modificare l'endpoint per correggere l'errore, selezionare *Torna ai dettagli dell'endpoint* e aggiornare le informazioni. Quindi, selezionare *Test e creare endpoint*.
 +
+[NOTE]
+====
+*** La creazione dell'endpoint non riesce se i servizi della piattaforma non sono abilitati per l'account tenant. Contattare l'amministratore di StorageGRID.
+*** Dopo aver salvato un endpoint webhook, StorageGRID invia il seguente messaggio di test per verificare che l'endpoint sia raggiungibile: `{"testMessage":"StorageGRID Test Message"}`. Puoi ignorare questi messaggi di test.
 
-NOTE: La creazione dell'endpoint non riesce se i servizi della piattaforma non sono abilitati per l'account tenant. Contattare l'amministratore di StorageGRID.
 
+====
 
 
 

@@ -56,3 +56,6 @@ NOTE: La chiave privata del client deve essere in formato crittografato OpenSSL 
 
 
 
+
+
+NOTE: Dopo aver salvato un endpoint webhook, StorageGRID invia il seguente messaggio di test per verificare che l'endpoint sia raggiungibile: `{"testMessage":"StorageGRID Test Message"}`. Puoi ignorare questi messaggi di test.

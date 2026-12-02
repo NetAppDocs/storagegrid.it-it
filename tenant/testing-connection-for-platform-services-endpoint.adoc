@@ -37,3 +37,6 @@ Viene visualizzata la pagina dei dettagli dell'endpoint.
 
 
 
+
+
+NOTE: Dopo aver salvato un endpoint webhook, StorageGRID invia il seguente messaggio di test per verificare che l'endpoint sia raggiungibile: `{"testMessage":"StorageGRID Test Message"}`. Puoi ignorare questi messaggi di test.
